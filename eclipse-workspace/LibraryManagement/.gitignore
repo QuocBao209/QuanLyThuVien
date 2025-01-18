@@ -34,48 +34,52 @@ build/
 .vscode/
 
 # Các tệp hệ thống và thư mục không liên quan
-.bash_history
-.cache/
-.config/
-.eclipse/
-.gitconfig
-.lemminx/
-.lesshst
-.m2/
-.p2/
-.packettracer
-.redhat/
-.scenebuilder/
-.sts4/
-.vscode/
-3D Objects/
-AppData/
-AppMods/
-Contacts/
-CrossDevice/
-Desktop/
-Documents/
-Downloads/
-Favorites/
-IntelliJ IDEA Community Edition 2024.3.1.1/
-IntelliJ-workplace/
-Links/
-Music/
-NTUSER.DAT*
-OOP-Tour-Du-Lich/
-OOP/
-OneDrive/
-QuanLyThuVien/
-QuanLyThuVienJSPServletMVC/
-Recorded Calls/
-Saved Games/
-Searches/
-Videos/
-apache-tomcat-8.5.99/
-.metadata/
-eclipse/
-ideaIC-2024.3.1.1.exe
-javaFxTourPlanner/
-ntuser.dat.LOG1
-ntuser.dat.LOG2
-ntuser.ini
+../../.bash_history
+        ../../.cache/
+        ../../.config/
+        ../../.eclipse/
+        ../../.gitconfig
+        ../../.lemminx/
+        ../../.lesshst
+        ../../.m2/
+        ../../.p2/
+        ../../.packettracer
+        ../../.redhat/
+        ../../.scenebuilder/
+        ../../.sts4/
+        ../../.viminfo
+        ../../.vscode/
+        ../../3D Objects/
+        ../../AppData/
+        ../../AppMods/
+        ../../Contacts/
+        ../../CrossDevice/
+        ../../Desktop/
+        ../../Documents/
+        ../../Downloads/
+        ../../Favorites/
+        ../../IntelliJ IDEA Community Edition 2024.3.1.1/
+        ../../IntelliJ-workplace/
+        ../../Links/
+        ../../Music/
+        ../../NTUSER.DAT
+        ../../NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TM.blf
+        ../../NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000001.regtrans-ms
+        ../../NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000002.regtrans-ms
+        ../../OOP-Tour-Du-Lich/
+        ../../OOP/
+        ../../OneDrive/
+        ../../QuanLyThuVien/
+        ../../QuanLyThuVienJSPServletMVC/
+        ../../Recorded Calls/
+        ../../Saved Games/
+        ../../Searches/
+        ../../Videos/
+        ../../apache-tomcat-8.5.99/
+        ../.metadata/
+        ../../eclipse/
+        ../../ideaIC-2024.3.1.1.exe
+        ../../javaFxTourPlanner/
+        ../../ntuser.dat.LOG1
+        ../../ntuser.dat.LOG2
+        ../../ntuser.ini
