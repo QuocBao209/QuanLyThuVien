@@ -1,10 +1,11 @@
+# Các tệp và thư mục không liên quan
 HELP.md
 target/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
 
-### STS ###
+### STS ### 
 .apt_generated
 .classpath
 .factorypath
@@ -31,3 +32,50 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Các tệp hệ thống và thư mục không liên quan
+.bash_history
+.cache/
+.config/
+.eclipse/
+.gitconfig
+.lemminx/
+.lesshst
+.m2/
+.p2/
+.packettracer
+.redhat/
+.scenebuilder/
+.sts4/
+.vscode/
+3D Objects/
+AppData/
+AppMods/
+Contacts/
+CrossDevice/
+Desktop/
+Documents/
+Downloads/
+Favorites/
+IntelliJ IDEA Community Edition 2024.3.1.1/
+IntelliJ-workplace/
+Links/
+Music/
+NTUSER.DAT*
+OOP-Tour-Du-Lich/
+OOP/
+OneDrive/
+QuanLyThuVien/
+QuanLyThuVienJSPServletMVC/
+Recorded Calls/
+Saved Games/
+Searches/
+Videos/
+apache-tomcat-8.5.99/
+.metadata/
+eclipse/
+ideaIC-2024.3.1.1.exe
+javaFxTourPlanner/
+ntuser.dat.LOG1
+ntuser.dat.LOG2
+ntuser.ini
